@@ -20,5 +20,3 @@
 - 💚 **Pupil @ Codeforces** | **2⭐ @ CodeChef**
 - 🥇 **Top 100 Teams** — Code With Bharat Hackathon
 - 🎤 **Organiser @ QNITA** — Quantum Fest of IBM, NIT Agartala
-- 🌱 Strengthening Software Engineering skills through **DSA** and **CS Fundamentals**
-- 🎯 Aspiring **Full Stack Developer**
